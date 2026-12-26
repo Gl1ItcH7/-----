@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8dce8" />
+  <title>یه نامه برای تو 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true">
+    <span>✦</span><span>♡</span><span>✧</span><span>♡</span><span>✦</span><span>✧</span>
+  </div>
+
+  <main class="scene">
+    <div class="top-note">برای یه آدمِ خیلی خاص <span>♡</span></div>
+    <h1>یه نامه برات رسیده!</h1>
+    <p class="subtitle">صندوق رو لمس کن تا نامه‌ات رو ببینی</p>
+
+    <button class="mailbox-button" id="openMailbox" aria-label="باز کردن صندوق پستی">
+      <div class="mailbox">
+        <div class="mailbox-flag"></div>
+        <div class="mailbox-roof"></div>
+        <div class="mailbox-body">
+          <div class="mailbox-slot"></div>
+          <div class="mailbox-heart">♥</div>
+          <div class="mailbox-door"></div>
+        </div>
+        <div class="mailbox-post"></div>
+        <div class="mailbox-base"></div>
+      </div>
+      <span class="tap-hint">برای باز کردن کلیک کن ♡</span>
+    </button>
+
+    <section class="sender-card" aria-label="مشخصات فرستنده">
+      <img src="assets/sender-profile.jpeg" alt="عکس پروفایل فرستنده" />
+      <div class="sender-caption">از طرف <strong>پرپر</strong></div>
+    </section>
+
+    <div class="footer-hearts">♡　✧　♡　✧　♡</div>
+  </main>
+
+  <div class="overlay" id="letterOverlay" aria-hidden="true">
+    <section class="letter" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+      <button class="close-letter" id="closeLetter" aria-label="بستن نامه">×</button>
+      <div class="letter-decoration">♡ ✿ ♡</div>
+      <div class="letter-inner">
+        <div class="letter-stamp">با کلی عشق<br>♡</div>
+        <h2 id="letterTitle">قلب من، ماهگردمون مبارک🫠</h2>
+        <div class="letter-text">
+          <p>نمی‌دونم چطوری باید از حسی که بهت دارم حرف بزنم که کامل گفته باشمش فقط می‌دونم تو برام تبدیل شدی به یه آدمی که بودنش با هیچ‌کس دیگه‌ای قابل مقایسه نیست. کسی که دلم می‌خواد از همه‌چیز براش بگم باهاش از ته دل بخندم و حتی توی ساکت‌ترین لحظه‌هام هم کنارش باشم.</p>
+          <p>من قرار نیست ادعا کنم همیشه همه‌چیز بینمون بی‌نقصه اما چیزی که برام مهمه اینه که دلم می‌خواد توی روزهای خوب و بد پشت همو خالی نکنیم .. یا الکی حال همو خراب نکنیم ، کلی چیز بینمون هس برای رعایت کردن میدونی که :)</p>
+          <p>دلم می‌خواد هر بار که به عقب نگاه می‌کنیم از اینکه همدیگه رو داریم خوشحال باشیم. نینیم تو یکی از قشنگ‌ترین اتفاقای زندگی منی و امیدوارم هنوز کلی ماهگرد و کلی خاطره‌ی دونفره در انتظارمون باشه.</p>
+          <p class="signoff">دوستت دارم پسرم <span>♡</span></p>
+        </div>
+        <div class="letter-bottom">با عشق، پرپر　✧</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
